@@ -1,0 +1,87 @@
+h1{
+    font-size: 32px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 15px;
+    margin-top: 40px;
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+}
+h3{
+     font-family: Arial, Helvetica, sans-serif;
+margin-bottom: 17px;
+    }
+p{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 950px;
+    margin-top: 70px;
+    margin-bottom: 80px;
+    margin:15px auto;
+    padding-bottom: 15px;
+    border-bottom: #000;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+div{
+    text-align: center;
+}
+img{
+    width: 190px;
+    padding: 15px
+    
+}
+a{
+    background-color: #49B970;
+width: 100px;
+height: 30px;
+border-radius: 50px;
+display: inline-block;
+line-height: 33px; 
+color:white;
+text-decoration: none;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 14px;
+padding: 5px;
+}
+
+h5{
+    padding-top: 15px;
+    padding-bottom: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.pri{
+    margin-top: 30px; ;
+}
+
+.seg{
+    margin-bottom:20px ;
+    padding-top: 10px;
+
+}
+.tree{
+    margin-top: 70px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 40px auto;
+  width: 7000px;
+  padding: 20px;
+  margin-right: 10px;
+}
+
+.black{
+font-weight: bold;
+font-size: 18px;
+
+}
